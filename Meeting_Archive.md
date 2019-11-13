@@ -1,1 +1,1 @@
-[Next Meeting (TBC)](https://github.com/pysat/pysatMissionPlanning/wiki/2019_11_20)
+[2019 11 20](https://github.com/pysat/pysatMissionPlanning/wiki/2019_11_20) (Next Meeting)
